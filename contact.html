@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <title>City Wok - Contact Us</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <link rel="stylesheet" href="style.css">
+    <link rel="icon" href="/images/citywoklogo.webp" type="images/webp">
+</head>
+<body>
+    <div class="container">
+        <header>
+            <div class="logo">
+                <img src="/images/citywoklogo.webp" alt="City Wok Logo">
+            </div>
+            <nav>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="menu.html">Menu</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </nav>
+        </header>
+
+        <div class="page-title-section">
+            <h1>Contact Us</h1>
+            <p>Get in touch or make a reservation.</p>
+        </div>
+
+        <div class="contact-info-section">
+            <h2 class="section-title">When We Are Open</h2>
+            <div class="business-hours">
+                <p>Monday - Friday: 10am - 11pm</p>
+                <p>Saturday: 10am - 11pm</p>
+                <p>Sunday: 10am - 9pm</p>
+                <p>We are always open. Except when we are not.</p>
+            </div>
+        </div>
+        
+        <div class="map-section">
+            <h2 class="section-title">Our Location</h2>
+            <img src="/images/map.webp" alt="City Wok Location Map" style="max-width: 100%;">
+        </div>
+        
+        <div class="contact-form-section">
+            <h2 class="section-title">Make a Reservation</h2>
+            <p>You can make a reservation, but it's not like you need one. We're not busy.</p>
+            <form action="#" method="POST" class="reservation-form">
+                <label for="name">Name:</label>
+                <input type="text" id="name" name="name" placeholder="Your Name">
+                
+                <label for="email">Email:</label>
+                <input type="email" id="email" name="email" placeholder="Your Email">
+                
+                <label for="phone">Phone:</label>
+                <input type="tel" id="phone" name="phone" placeholder="Your Phone Number">
+                
+                <label for="date">Date:</label>
+                <input type="date" id="date" name="date" placeholder="mm/dd/yyyy">
+                
+                <label for="party-size">Party Size:</label>
+                <input type="number" id="party-size" name="party-size" min="1" max="10" placeholder="Number">
+                
+                <label for="requests">Special Requests:</label>
+                <textarea id="requests" name="requests" placeholder="More sauce?"></textarea>
+                
+                <button type="submit" class="cta-button">Reserve a Table</button>
+            </form>
+        </div>
+
+        <footer>
+            <p>&copy; 2025 City Wok. All Rights Reserved. Thank you for your business.</p>
+        </footer>
+    </div>
+</body>
+</html>
